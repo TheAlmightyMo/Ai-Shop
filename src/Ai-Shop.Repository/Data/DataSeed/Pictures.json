@@ -1,0 +1,43 @@
+[
+  {
+    "PictureURL": "images/products/Dress.jpg",
+    "ProductId": 1
+  },
+  {
+    "PictureURL": "images/products/Dress01.jfif",
+    "ProductId": 1
+  },
+  {
+    "PictureURL": "images/products/Blousejfif.jfif",
+    "ProductId": 2
+  },
+  {
+    "PictureURL": "images/products/Jeans.jpg",
+    "ProductId": 3
+  },
+ 
+  {
+    "PictureURL": "images/products/T-Shirt.jpg",
+    "ProductId": 4
+  },
+  {
+    "PictureURL": "images/products/Sweater.jpg",
+    "ProductId": 5
+  },
+  {
+    "PictureURL": "images/products/sleveejfif.jfif",
+    "ProductId": 6
+  },
+  {
+    "PictureURL": "images/products/Hoodie.jpg",
+    "ProductId": 7
+  },
+  {
+    "PictureURL": "images/products/Sportman.jpg",
+    "ProductId":8
+  },
+  {
+    "PictureURL": "images/products/MenSuits.png",
+    "ProductId": 9
+  }
+]

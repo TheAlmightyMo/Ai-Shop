@@ -1,0 +1,141 @@
+{
+	"info": {
+		"_postman_id": "627e9f86-8dac-48ab-8428-aaddd35b1f86",
+		"name": "3.WishlistModule",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31340959",
+		"_collection_link": "https://gold-crater-307052.postman.co/workspace/My-Workspace~14170f5f-f5d5-40b4-8e39-1fcece1be9a7/collection/31340959-627e9f86-8dac-48ab-8428-aaddd35b1f86?action=share&source=collection_link&creator=31340959"
+	},
+	"item": [
+		{
+			"name": "GetOrReCreateWishlist",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7084/api/Wishlists/{id}?Wishlistid=wishlist1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Wishlists",
+						"{id}"
+					],
+					"query": [
+						{
+							"key": "Wishlistid",
+							"value": "wishlist1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateOrCreateWishlist",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": \"wishlist1\",\r\n  \"items\":\r\n   [\r\n    {\r\n      \"id\": 8,\r\n      \"productName\": \"Sport\",\r\n      \"pictureUrl\": \"https://localhost:7084/images/products/Sportman.jpg\",\r\n      \"size\": \"M\",\r\n      \"type\": \"Sport\",\r\n      \"price\": 39.99,\r\n      \"quantity\": 2\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Wishlists",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Wishlists"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeleteWishlist",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Wishlists?Wishlistid=wishlist1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Wishlists"
+					],
+					"query": [
+						{
+							"key": "Wishlistid",
+							"value": "wishlist1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeleteWishlistItem",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Wishlists?Wishlistid=wishlist1&itemid=8",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Wishlists"
+					],
+					"query": [
+						{
+							"key": "Wishlistid",
+							"value": "wishlist1"
+						},
+						{
+							"key": "itemid",
+							"value": "8"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

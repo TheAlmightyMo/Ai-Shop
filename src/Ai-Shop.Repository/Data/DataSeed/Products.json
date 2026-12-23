@@ -1,0 +1,75 @@
+[
+  {
+    "Name": "Dress",
+    "Description": "Description of Product 1",
+    "Price": 49.99,
+    "IsDesignable": false,
+    "GenderType": 0,
+    "TypeId": 1
+  },
+  {
+    "Name": "Blouse",
+    "Description": "Description of Product 2",
+    "Price": 29.99,
+    "IsDesignable": false,
+    "GenderType": 0,
+    "TypeId": 2
+  },
+
+    {
+        "Name": "Jeans",
+        "Description": "Description of Product 4",
+        "Price": 39.99,
+        "IsDesignable": false,
+        "GenderType": 1,
+        "TypeId": 3
+    },
+  {
+    "Name": "T-Shirt",
+    "Description": "Description of Product 5",
+    "Price": 50.99,
+    "IsDesignable": true,
+    "GenderType": 2,
+    "TypeId": 6
+  },
+  {
+    "Name": "SweatShirt",
+    "Description": "Description of Product 6",
+    "Price": 20.0,
+    "IsDesignable": true,
+    "GenderType": 2,
+    "TypeId": 7
+  },
+  {
+    "Name": "Slevee",
+    "Description": "Description of Product 7",
+    "Price": 39.99,
+    "IsDesignable": true,
+    "GenderType": 2,
+    "TypeId": 8
+  },
+  {
+    "Name": "Hoodie",
+    "Description": "Description of Product 8",
+    "Price": 60.99,
+    "IsDesignable": true,
+    "GenderType": 2,
+    "TypeId": 9
+  },
+    {
+        "Name": "Sport",
+        "Description": "Description of Product 9",
+        "Price": 39.99,
+        "IsDesignable": false,
+        "GenderType": 2,
+        "TypeId": 4
+    },
+    {
+        "Name": "Suit",
+        "Description": "Description of Product 10",
+        "Price": 39.99,
+        "IsDesignable": false,
+        "GenderType": 1,
+        "TypeId": 5
+    }
+]

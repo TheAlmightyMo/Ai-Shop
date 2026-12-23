@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "John Doe",
+    "Email": "john@example.com"
+  },
+  {
+    "Name": "Jane Smith",
+    "Email": "jane@example.com"
+  },
+  {
+    "Name": "Alice Johnson",
+    "Email": "alice@example.com"
+  },
+  {
+    "Name": "Bob Anderson",
+    "Email": "bob@example.com"
+  },
+  {
+    "Name": "Emily Davis",
+    "Email": "emily@example.com"
+  },
+  {
+    "Name": "Michael Wilson",
+    "Email": "michael@example.com"
+  },
+  {
+    "Name": "Sophia Brown",
+    "Email": "sophia@example.com"
+  },
+  {
+    "Name": "William Garcia",
+    "Email": "william@example.com"
+  }
+]

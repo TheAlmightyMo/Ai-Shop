@@ -1,0 +1,22 @@
+[
+  {
+    "ProductId": 5,
+    "LogoId": 1
+  },
+  {
+    "ProductId": 6,
+    "LogoId": 2
+  },
+  {
+    "ProductId": 7,
+    "LogoId": 3
+  },
+  {
+    "ProductId": 8,
+    "LogoId": 4
+  },
+  {
+    "ProductId": 9,
+    "LogoId": 5
+  }
+]

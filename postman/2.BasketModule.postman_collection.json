@@ -1,0 +1,153 @@
+{
+	"info": {
+		"_postman_id": "cd06c450-e67a-454b-b294-567e45ef821a",
+		"name": "2.BasketModule",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31340959",
+		"_collection_link": "https://gold-crater-307052.postman.co/workspace/My-Workspace~14170f5f-f5d5-40b4-8e39-1fcece1be9a7/collection/31340959-cd06c450-e67a-454b-b294-567e45ef821a?action=share&source=collection_link&creator=31340959"
+	},
+	"item": [
+		{
+			"name": "GetOrReCreateBasket",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Baskets/1?BasketId=basket1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Baskets",
+						"1"
+					],
+					"query": [
+						{
+							"key": "BasketId",
+							"value": "basket1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateOrCreateBasket",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": \"basket1\",\r\n  \"items\":\r\n   [\r\n    {\r\n      \"id\": 8,\r\n      \"productName\": \"Sport\",\r\n      \"pictureUrl\": \"https://localhost:7084/images/products/Sportman.jpg\",\r\n      \"size\": \"M\",\r\n      \"color\":\"\",\r\n      \"type\": \"Sport\",\r\n      \"price\": 39.99,\r\n      \"quantity\": 2\r\n    }\r\n  ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Baskets",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Baskets"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeleteBasket",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Baskets?BasketId=basket1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Baskets"
+					],
+					"query": [
+						{
+							"key": "BasketId",
+							"value": "basket1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeleteBaskettItem",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/Baskets?Basketid=basket1&itemId=8",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"Baskets"
+					],
+					"query": [
+						{
+							"key": "Basketid",
+							"value": "basket1"
+						},
+						{
+							"key": "itemId",
+							"value": "8"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

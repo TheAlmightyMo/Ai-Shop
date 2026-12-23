@@ -1,0 +1,155 @@
+{
+	"info": {
+		"_postman_id": "93bc9bc6-6a48-4eb8-b913-0c5bd2479c39",
+		"name": "4.OrderModule",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31340959",
+		"_collection_link": "https://gold-crater-307052.postman.co/workspace/My-Workspace~14170f5f-f5d5-40b4-8e39-1fcece1be9a7/collection/26568052-93bc9bc6-6a48-4eb8-b913-0c5bd2479c39?action=share&source=collection_link&creator=31340959"
+	},
+	"item": [
+		{
+			"name": "Create Order",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"buyerEmail\":\"omniasabty@gmail.com\",\r\n    \"basketId\":\"order1\",\r\n    \"deliveryMethodId\":1,\r\n    \"shippingAddress\":\r\n    {\r\n        \"firstName\":\"Omnia\",\r\n        \"lName\":\"Hani\",\r\n        \"street\" :\"10 the street\" ,\r\n        \"city\":\"Sau Paulo\",\r\n        \"country\":\"Barsil\",\r\n        \"postalCode\":\"05001-000\"\r\n\r\n    }\r\n\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/api/Orders",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Basket",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": \"order1\",\r\n  \"items\":\r\n   [\r\n    {\r\n      \"id\": 9,\r\n      \"productName\": \"Suit\",\r\n      \"pictureUrl\": \"https://localhost:7084/images/products/MenSuits.png\",\r\n      \"size\": \"M\",\r\n      \"color\":\"Black\",\r\n      \"type\": \"Sport\",\r\n      \"price\": 20,\r\n      \"quantity\": 2\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/api/Baskets",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Baskets"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Orders For User",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/Orders?buyerEmail=omniasabty@gmail.com",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Orders"
+					],
+					"query": [
+						{
+							"key": "buyerEmail",
+							"value": "omniasabty@gmail.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Order For User",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/Orders/3?buyerEmail=omniasabty@gmail.com",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Orders",
+						"3"
+					],
+					"query": [
+						{
+							"key": "buyerEmail",
+							"value": "omniasabty@gmail.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Delivery Methods",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/Orders/deliveryMethods",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Orders",
+						"deliveryMethods"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetOrders",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/Orders/All",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Orders",
+						"All"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

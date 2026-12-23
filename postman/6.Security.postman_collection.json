@@ -1,0 +1,514 @@
+{
+	"info": {
+		"_postman_id": "d3d5ca26-f4fd-40e1-8cde-75cfe5709d5d",
+		"name": "6.Security",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31340959",
+		"_collection_link": "https://gold-crater-307052.postman.co/workspace/My-Workspace~14170f5f-f5d5-40b4-8e39-1fcece1be9a7/collection/31340959-d3d5ca26-f4fd-40e1-8cde-75cfe5709d5d?action=share&source=collection_link&creator=31340959"
+	},
+	"item": [
+		{
+			"name": "Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"displayName\":\"Admin\",\r\n    \"email\":\"Admin@gmail.com\",\r\n    \"password\":\"Pa$$w0rd\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/Register",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"Register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\":\"Mahmood@gmail.com\",\r\n    \"password\":\"Pa$$w0rd\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/Login",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"Login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ChangePassword",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"CurrentPassword\":\"Pa$$w0rd\",\r\n    \"NewPassword\":\"NewPa$$w0rd\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/ChangePassword",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"ChangePassword"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SignOut",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/SignOut",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"SignOut"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetCurrentUser",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/GetCurrentUser",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"GetCurrentUser"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetCurrentUserAddress",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/Address",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"Address"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateUserAddress",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n     \"firstName\": \"Mahmood\",\r\n    \"lName\": \"Mido\",\r\n    \"city\": \"Cairo\",\r\n    \"street\": \"NasrCityUpdated\",\r\n    \"country\": \"Egypt\",\r\n    \"postalCode\": \"05001-000\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/UpdateAddress",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"UpdateAddress"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CheckIfEmailExists",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/EmailExists?email=Mahmoodmido@gmail.com",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"EmailExists"
+					],
+					"query": [
+						{
+							"key": "email",
+							"value": "Mahmoodmido@gmail.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SignOut",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/Accounts/SignOut",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"Accounts",
+						"SignOut"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ForgotPassword",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "REPLACE_WITH_YOUR_OWN_TOKEN",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/ForgotPassword?Email=omniah286@gmail.com",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"ForgotPassword"
+					],
+					"query": [
+						{
+							"key": "Email",
+							"value": "omniah286@gmail.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ResetPassword",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/ResetPassword?NewPassord=Pass@word1&token=CfDJ8F1MzsG3V%2FFGpgqFHFOOEBRp5T09M3e8NtlBWUb%2FGa3wCyNE1AQTFsIcpnkOb7Y%2BhmrOwOcqWC4VndvuGGFCCBvCkwX706rUK9Jn5VqS0iVior6C8ml8fVrZ5uJOubHTeBgWIVdlEUkK%2Fmopb6ThbpBC5kg8BMqk8xkKDx20DY0OD0OrPxXRzrqD2vewalmURFZjbYQRradtCNsp6pB5fZfEAk1uBRgpnXsoPnI%2Bl%2FMC&email=omniah286@gmail.com",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"ResetPassword"
+					],
+					"query": [
+						{
+							"key": "NewPassord",
+							"value": "Pass@word1"
+						},
+						{
+							"key": "token",
+							"value": "CfDJ8F1MzsG3V%2FFGpgqFHFOOEBRp5T09M3e8NtlBWUb%2FGa3wCyNE1AQTFsIcpnkOb7Y%2BhmrOwOcqWC4VndvuGGFCCBvCkwX706rUK9Jn5VqS0iVior6C8ml8fVrZ5uJOubHTeBgWIVdlEUkK%2Fmopb6ThbpBC5kg8BMqk8xkKDx20DY0OD0OrPxXRzrqD2vewalmURFZjbYQRradtCNsp6pB5fZfEAk1uBRgpnXsoPnI%2Bl%2FMC"
+						},
+						{
+							"key": "email",
+							"value": "omniah286@gmail.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GoogleLogin",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/GoogleLogin",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"GoogleLogin"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GoogleResponse",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:7084/api/accounts/GoogleResponse",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"accounts",
+						"GoogleResponse"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AddRole",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"userId\":\"14631573-4291-40a7-8fdb-285d4d4ef323\",\r\n \"role\":\"Admin\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:7084/api/AuthDevCreed/addrole",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "7084",
+					"path": [
+						"api",
+						"AuthDevCreed",
+						"addrole"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

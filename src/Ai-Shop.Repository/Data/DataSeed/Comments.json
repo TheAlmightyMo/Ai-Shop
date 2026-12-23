@@ -1,0 +1,42 @@
+[
+  {
+    "CommentText": "Great product!",
+    "ProductReviewId": 1
+  },
+  {
+    "CommentText": "Nice review!",
+    "ProductReviewId": 2
+  },
+  {
+    "CommentText": "Could be better.",
+    "ProductReviewId": 3
+  },
+  {
+    "CommentText": "Awesome!",
+    "ProductReviewId": 4
+  },
+  {
+    "CommentText": "Not satisfactory.",
+    "ProductReviewId": 5
+  },
+  {
+    "CommentText": "Excellent!",
+    "ProductReviewId": 6
+  },
+  {
+    "CommentText": "Good review.",
+    "ProductReviewId": 7
+  },
+  {
+    "CommentText": "Average.",
+    "ProductReviewId": 8
+  },
+  {
+    "CommentText": "Outstanding!",
+    "ProductReviewId": 9
+  },
+  {
+    "CommentText": "Very helpful.",
+    "ProductReviewId": 10
+  }
+]
