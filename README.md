@@ -1,5 +1,5 @@
 # Ai-Shop — AI-powered e-commerce platform
-
+Ai-Shop is a print-on-demand store: a customer picks a blank t-shirt or hoodie, uploads their own design or adds text, pays through Stripe, and gets similar-product suggestions generated from the image they uploaded.
 Graduation project: an e-commerce backend with an AI product-recommendation engine,
 an admin dashboard, and a documented REST API.
 
